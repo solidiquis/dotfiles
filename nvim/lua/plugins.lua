@@ -102,12 +102,12 @@ vim.pack.add({
 		src = "https://github.com/tckmn/hotdog.vim",
 		version = "3b3b271e27a138a9f6d4130ee55e429ccaf78f35",
 	},
+	{
+		src = "https://github.com/kungfusheep/mfd.nvim",
+		version = "72ae627792960a7e490cb5242a78c570d02ba775",
+	},
 
 	-- Misc.
-	{
-		src = "https://github.com/johmsalas/text-case.nvim",
-		version = "e898cfd46fa6cde0e83abb624a16e67d2ffc6457",
-	},
 	{
 		src = "https://github.com/preservim/nerdcommenter",
 		version = "a462bbda1e26f44fb3d3eb9d9d1c6a07aa98e665",

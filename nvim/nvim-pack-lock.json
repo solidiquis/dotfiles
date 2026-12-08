@@ -54,6 +54,11 @@
       "src": "https://github.com/mason-org/mason.nvim",
       "version": "'v2.2.1'"
     },
+    "mfd.nvim": {
+      "rev": "72ae627792960a7e490cb5242a78c570d02ba775",
+      "src": "https://github.com/kungfusheep/mfd.nvim",
+      "version": "'72ae627792960a7e490cb5242a78c570d02ba775'"
+    },
     "modus-themes.nvim": {
       "rev": "17a64464c27c1be605adca13dbe48f2f402fe107",
       "src": "https://github.com/miikanissi/modus-themes.nvim",
