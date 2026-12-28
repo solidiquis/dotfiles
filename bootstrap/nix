@@ -18,6 +18,7 @@ ln -s "$DOTFILES/alacritty/alacritty.yml" "$HOME/.alacritty.yml"
 ln -s "$DOTFILES/alacritty/alacritty_color_schemes.yml" "$HOME/.alacritty_color_schemes.yml"
 ln -s "$DOTFILES/ruby/.irbrc" "$HOME/.irbrc"
 ln -s "$DOTFILES/wezterm" "$HOME/.config/wezterm"
+ln -s "$DOTFILES/k9s" "$HOME/.config/k9s"
 
 # Init system dependencies
 if [[ "$OSTYPE" =~ "darwin" ]]; then
